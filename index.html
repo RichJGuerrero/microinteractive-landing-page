@@ -1,52 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MicroInteractive</title>
-  <meta
-    name="description"
-    content="MicroInteractive builds premium gaming experiences with a focus on clarity, performance, and thoughtful design."
-  >
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fight Timer – Boxing & HIIT</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #0a0a0a;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 500px;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #aaa;
+      margin-bottom: 20px;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 12px 20px;
+      background: #e11d2e;
+      border-radius: 10px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #aaa;
+      text-decoration: none;
+    }
+  </style>
 </head>
+
 <body>
-  <div class="page-shell">
-    <main class="container">
-      <header class="hero">
-        <p class="eyebrow">Software Company</p>
-        <h1>MicroInteractive</h1>
-        <p class="tagline">Building premium gaming experiences.</p>
-      </header>
+  <div class="container">
+    <h1>Fight Timer</h1>
+    <p>Boxing & HIIT Interval Timer</p>
 
-      <section class="card" aria-labelledby="featured-app-title">
-        <div class="section-label">Featured App</div>
-        <h2 id="featured-app-title">Premium Pocket Blackjack</h2>
-        <p>
-          A smooth, responsive Blackjack experience designed for clarity, speed, and a true casino
-          feel.
-        </p>
-        <a class="text-link" href="privacy.html">View Privacy Policy</a>
-      </section>
+    <p>
+      A clean, customizable workout timer built for real training sessions.
+      No distractions. Just focus.
+    </p>
 
-      <section class="card" aria-labelledby="about-title">
-        <div class="section-label">About</div>
-        <h2 id="about-title">Focused by design</h2>
-        <p>
-          MicroInteractive builds clean, focused gaming experiences with an emphasis on
-          performance, clarity, and thoughtful design.
-        </p>
-      </section>
+    <div class="cta">Coming Soon on iOS</div>
 
-      <section class="card" aria-labelledby="contact-title">
-        <div class="section-label">Contact</div>
-        <h2 id="contact-title">Get in touch</h2>
-        <p>Contact: <a class="text-link" href="mailto:richjguerrero@gmail.com">richjguerrero@gmail.com</a></p>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <a href="privacy.html">Privacy Policy</a>
+    <footer>
+      <br />
+      <a href="/privacy.html">Privacy Policy</a>
     </footer>
   </div>
 </body>
